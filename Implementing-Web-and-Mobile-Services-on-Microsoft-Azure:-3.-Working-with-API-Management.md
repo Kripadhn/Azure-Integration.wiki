@@ -75,5 +75,49 @@
 ![image](https://user-images.githubusercontent.com/51108253/169900131-3f9e0c7b-d733-4c7d-97d2-19e1d958ae86.png)
 
 
+## **4. Registering for API Access as a Developer**
+
+
+![image](https://user-images.githubusercontent.com/51108253/169986915-08af8d39-22ea-4d66-a09f-9c0a16e39b6d.png)
+
+
+![image](https://user-images.githubusercontent.com/51108253/169986978-20fa4b29-e96b-488d-9a4a-886e37d69b7c.png)
+
+
+![image](https://user-images.githubusercontent.com/51108253/170018761-96e63e41-3f21-42c8-ad76-4b7e7bb692e3.png)
+
+
+![image](https://user-images.githubusercontent.com/51108253/170018840-e37d367b-d6c1-430c-8784-129783a8a59e.png)
+
+
+![image](https://user-images.githubusercontent.com/51108253/170018876-c3655353-b04b-4f6c-aaa8-e41ea6380e97.png)
+
+
+![image](https://user-images.githubusercontent.com/51108253/170018925-66e7274f-d6fc-4430-af95-e66956631f36.png)
+
+
+## **5. Throttling Requests with Rate Limiting**
+
+![image](https://user-images.githubusercontent.com/51108253/170024224-45874aaf-48ea-408d-ad00-03745de66940.png)
+
+
+![image](https://user-images.githubusercontent.com/51108253/170024332-447ab1c1-0731-4dbe-9c9f-99e033b192d2.png)
+
+
+![image](https://user-images.githubusercontent.com/51108253/170025151-7dcdd838-0088-41de-9b32-730fbb12552f.png)
+
+
+## **6. Adding Caching to Improve API Performance**
+
+
+![image](https://user-images.githubusercontent.com/51108253/170025863-460cc5de-8333-4604-8bfd-4c68a0c90eb1.png)
+
+
+## **7. Configuring API Versions**
+
+![image](https://user-images.githubusercontent.com/51108253/170026728-2f95ebeb-ac06-4b1d-baff-634b63a213cd.png)
+
+
+![image](https://user-images.githubusercontent.com/51108253/170026942-36fe75ed-4815-4128-ac02-be28727bc136.png)
 
 
